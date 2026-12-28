@@ -1,0 +1,1 @@
+Source-only checkout. The private Windows bundle additionally contains two optional supplemental quote extracts and detailed quality reports. Annual quote ZIPs are private. For a fresh source checkout use online options 2 or 4 or bank.py with your own range. Do not select optional supplements without the matching files. No raw tick data is distributed here.

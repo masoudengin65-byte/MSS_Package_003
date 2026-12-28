@@ -1,0 +1,8 @@
+.venv/
+bank/
+MSSBank/
+__pycache__/
+*.bin
+*.parquet
+*.zip
+Compile_Result*/

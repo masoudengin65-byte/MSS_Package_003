@@ -1,0 +1,1172 @@
+[
+ {
+  "symbol": "EURUSD",
+  "month": "2020-09",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2020_09.parquet",
+  "size": 37658190,
+  "sha256": "3895facc2188f511c880c962b5c7b73622f055019f76d68bb8cae1455609607d",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2020-10",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2020_10.parquet",
+  "size": 32224310,
+  "sha256": "7a2bc97d7f13fa37e3159c2101193e816a31b2f78004537dc96964e6871cd359",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2020-11",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2020_11.parquet",
+  "size": 27501235,
+  "sha256": "7c2439c6d6d6532888994bb4bd385f6f983de67a4d741dccf67c31f135b9c862",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2020-12",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2020_12.parquet",
+  "size": 23005590,
+  "sha256": "629fa8a3be5d9d552689fcfd2ee2470336ed4ca6e2175212464a4e9c5516f277",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2021-01",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2021_01.parquet",
+  "size": 21471979,
+  "sha256": "547917909fb4df294394482199b72fd31fe6e366c38558010c5b227f1cc1be3a",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2021-02",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2021_02.parquet",
+  "size": 17602288,
+  "sha256": "9d3b890d7e28775f07f531aca574165520b24752efcd48f9fb9c47490a6de8a9",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2021-03",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2021_03.parquet",
+  "size": 20742523,
+  "sha256": "a34b1cbe51bbfcf4576215f7d87b5609ea6b5ae6bb37e42d0e0800651404c9cf",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2021-04",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2021_04.parquet",
+  "size": 13214181,
+  "sha256": "5bae73c4cb58365ce976aeb31aab40264b4ac0dfda1383c9d03de2f0fea8dd6d",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2021-05",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2021_05.parquet",
+  "size": 14677265,
+  "sha256": "d20065a93d092e4f0f204ea2c76fe02cf187a835794b6899caadd42324d62d79",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2021-06",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2021_06.parquet",
+  "size": 14395464,
+  "sha256": "a54a2a62bcb5dccf78541e3e8c2316159a6a61bf1eed216e1977263bee07e2c7",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2021-07",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2021_07.parquet",
+  "size": 14828053,
+  "sha256": "05b4b714ebc65105f77a5535c59f11b3b3cefe1f03876b93f4344ae2efacfb93",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2021-08",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2021_08.parquet",
+  "size": 10265742,
+  "sha256": "0bc5f5026a4781ef14e4f661b13cba7b4894c6c888e6256fd0dd9d8e6b7b984d",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2021-09",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2021_09.parquet",
+  "size": 13509228,
+  "sha256": "fb01085bf414b9ca4428616b95fbc907bff0ef1c6c24e394becb9b9b870f1694",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2021-10",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2021_10.parquet",
+  "size": 12813410,
+  "sha256": "90892f21db0882b1a5631cf63658fb2995fb9d156d7e0ac6d60a22e49072ed3c",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2021-11",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2021_11.parquet",
+  "size": 16353021,
+  "sha256": "36320362b664623a4bdc7e9b3f0fd4c58036ca62a3230d5a4048c370e4b7019f",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2021-12",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2021_12.parquet",
+  "size": 15300314,
+  "sha256": "fd70557748178effcbc83c230d966a3fd9ff2feaf008b2dd355e4a1d3af69ba5",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2022-01",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2022_01.parquet",
+  "size": 15222984,
+  "sha256": "02dabea6d483edc33213a4f83836e43a7b5695449557a431724c7b2ee7a11ce0",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2022-02",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2022_02.parquet",
+  "size": 18482005,
+  "sha256": "e787c5049d283e35230b90f9d662dff1027f5f007ca051b1de1d42ecc4ab458c",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2022-03",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2022_03.parquet",
+  "size": 29156859,
+  "sha256": "1d9ce67d0eff950ee9b003027cf6a38b531f489e6eb2aef94a69eb6bb3c31058",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2022-04",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2022_04.parquet",
+  "size": 22460236,
+  "sha256": "72c4c8de7bd95348dc2b7315f5476f260e6d0404001309db256a6c9c4608b5a8",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2022-05",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2022_05.parquet",
+  "size": 28337566,
+  "sha256": "c1890e44fb267d49a8ba4dd857318a7eb6eb4c0e8c31d2b0647b93520251273c",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2022-06",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2022_06.parquet",
+  "size": 27563918,
+  "sha256": "d0f2ec53e8d4abb77f391df9be7f29ccee55fa05a7476e7cc852ba2b971bc92b",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2022-07",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2022_07.parquet",
+  "size": 32639867,
+  "sha256": "cf11478f9ee8e50fe0b341fd738ce2d5fb74b7fbfde0e4546d1eaea932a777f5",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2022-08",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2022_08.parquet",
+  "size": 38391022,
+  "sha256": "545822c5475a178adde4c1f2f7ae3ca3a6fffdfbc2bfbe7d8ed391aac156ad38",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2022-09",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2022_09.parquet",
+  "size": 49056893,
+  "sha256": "026aa81dfbb82c89800a6a3cfd3f56e6a8bfb6f68b91ad4584a383fde43653a8",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2022-10",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2022_10.parquet",
+  "size": 52239980,
+  "sha256": "99762d352778be0f05f54c7b473485566ec28c455940ebfd1a2f9166b81b7e5c",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2022-11",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2022_11.parquet",
+  "size": 47779700,
+  "sha256": "978af5ca28664342bc93e50b2680f63a71672399fec9bebc5949dcadbde3dc52",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2022-12",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2022_12.parquet",
+  "size": 37691239,
+  "sha256": "40e44f9aa1d6d8d74689f1f8351e1270498b756cfee0ca2feeb2a526afab2d3d",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2023-01",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2023_01.parquet",
+  "size": 32349828,
+  "sha256": "05a59f7928bd79eea9a6ec6290ed97ae7ecb1e63d22ab63eaebb45f6ee603aae",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2023-02",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2023_02.parquet",
+  "size": 29259285,
+  "sha256": "c4ef4626b22996b9058bdcd8add741743d25b45bccd7250ca5e69c1ade132408",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2023-03",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2023_03.parquet",
+  "size": 36414010,
+  "sha256": "3689d992e008a38ebb8f01e543cdc9b5e6d0ae1ca8a5aef90d3506d939c7c239",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2023-04",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2023_04.parquet",
+  "size": 20210801,
+  "sha256": "000bca822a129ab009cc88a4f16ee8181af75e51a96eeed0e8eda67060a753d7",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2023-05",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2023_05.parquet",
+  "size": 24179055,
+  "sha256": "799b8cfc91c8b9e80a7d095ef76a4fd3c3671aa2e5d0b4b9f45d9e9155a3ec0e",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2023-06",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2023_06.parquet",
+  "size": 22288149,
+  "sha256": "5addfde2fbf8e6092fe90e7feb9d2e294806fcede439f65d719579293cfce1e0",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2023-07",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2023_07.parquet",
+  "size": 22179134,
+  "sha256": "a67fd44314f1a3d5bbe4ee6ac49445f2cbdad99bb6c35009cfe49e00f9b6aaf6",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2023-08",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2023_08.parquet",
+  "size": 24182568,
+  "sha256": "64823f62aba419a724100ca4305972564dec28cce0762563bc768b3d61c2815a",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2023-09",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2023_09.parquet",
+  "size": 18638958,
+  "sha256": "4e5819277ab35c3b829d69aa2654af36413534a8171cf2ef9fe24cdb968b3f47",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2023-10",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2023_10.parquet",
+  "size": 23790098,
+  "sha256": "059238ed08200c667b0b7bd332146172c713dd5a1a57e69867f284c735ed3114",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2023-11",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2023_11.parquet",
+  "size": 20782167,
+  "sha256": "e96a49b81032349e23e66bf4fb21b2f4c48cbbd782edcea9fe32db52da916044",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2023-12",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2023_12.parquet",
+  "size": 22747675,
+  "sha256": "58fc4c51615c06d0b6b52ed32732d7d5ee670136c5e41dbf73e6ccb925052a14",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2024-01",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2024_01.parquet",
+  "size": 23381673,
+  "sha256": "0310606f2f53283e68142337f9bfe7dc283b851f89a4d6ac0bbce08399911df2",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2024-02",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2024_02.parquet",
+  "size": 18213927,
+  "sha256": "1f11ff1b7fac50c07865941e1f4c04f04bc0499978272bd6a1fe317455134895",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2024-03",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2024_03.parquet",
+  "size": 15709125,
+  "sha256": "90f525aa8449697e6194c7fedbaef34ed0fce599c2bd66bb1e0744e1fbdbdb28",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2024-04",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2024_04.parquet",
+  "size": 16847102,
+  "sha256": "86b669c346a906e180601bfc1bab65774694a82c7f59f4c0ab979e31023bc733",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2024-05",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2024_05.parquet",
+  "size": 13417626,
+  "sha256": "aa6528579eee98e0ceadc9fb8913320788c18ed40397395adda7a82dc1f40a95",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2024-06",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2024_06.parquet",
+  "size": 14053631,
+  "sha256": "2c173696cab6421af3e36c721c465e75301bb4a37d1afdcb295661b6bb5935b6",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2024-07",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2024_07.parquet",
+  "size": 15491941,
+  "sha256": "2179e1867d3190b132881098cb6b7fa37aaa193acb3230c1578db414c2bd7cc4",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2024-08",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2024_08.parquet",
+  "size": 19336784,
+  "sha256": "6f7d2b76fb9c1f90061553345d9566db3f922d6e7b873c4d3049b0fd675184f5",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2024-09",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2024_09.parquet",
+  "size": 19080794,
+  "sha256": "9baf9646ac186c79d900c59a763d8233255b40a6fd85e132c6312005c39c1504",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2024-10",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2024_10.parquet",
+  "size": 18682795,
+  "sha256": "768061976a0b5fce4809feb07b13bbfee2ec707f8daa36a87ad6a1f01ff0ab0c",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2024-11",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2024_11.parquet",
+  "size": 24835748,
+  "sha256": "776bdc48db78c67893867c973cbe8d6fde2e9ba7dfe2043c759843d18deb5ab2",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2024-12",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2024_12.parquet",
+  "size": 21408438,
+  "sha256": "8b1a93e540f9a967a98905c0c669720d9a78e82d8205a4e4704fad573b656187",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2025-01",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2025_01.parquet",
+  "size": 24421460,
+  "sha256": "d7ef5c667e1aa87d70b3d5b6a65b7919c010a2673da15d270ec762d546429ae0",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2025-02",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2025_02.parquet",
+  "size": 21342852,
+  "sha256": "38d3bff9a1b934396ad34190dfd221e19065d7f91bc4bc4111438052821c763b",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2025-03",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2025_03.parquet",
+  "size": 25323087,
+  "sha256": "2ecbc211f4d07ba0e3dee2f7b1d6230edd0d23062d88ad6f1abef41f9001afe5",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2025-04",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2025_04.parquet",
+  "size": 41299307,
+  "sha256": "fb1c4ff6ccc63b43b350fb083caf40684ef218b1b165e9d341fa6489359ac5b9",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2025-05",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2025_05.parquet",
+  "size": 25831657,
+  "sha256": "0f5135421c71272d5449c03aec9b8ad80faadb12aa760edbc2cc96eb4d38fdcc",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2025-06",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2025_06.parquet",
+  "size": 21363570,
+  "sha256": "2cae7ca0c8b81afadef604a25d2e4cf35ef859192d26b48a08b74605e53ee01f",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2025-07",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2025_07.parquet",
+  "size": 16432642,
+  "sha256": "d9def315814b27e5ce2904d396c88488260f5242c4ee28ad68a5f972c97723f4",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2025-08",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2025_08.parquet",
+  "size": 14077864,
+  "sha256": "c4aaeaf1e04d260d0c31cffab7b074e2d9b0a857ee4980203e165565780fb9c2",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2025-09",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2025_09.parquet",
+  "size": 15982375,
+  "sha256": "fbf9160a10e2a5defdc2ab950c9bf9f32b1586456bc3655d69a1cc7b1fe37deb",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2025-10",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2025_10.parquet",
+  "size": 15861584,
+  "sha256": "cdcb93c4f5d5fbad06c754ddfc61b64ff2a655ac13e964ab191e51c716d0fedd",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2025-11",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2025_11.parquet",
+  "size": 13255648,
+  "sha256": "116ad436b1ca1f086962c13c9718bef64ed09d8259cee0b9851697124f985bd4",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2025-12",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2025_12.parquet",
+  "size": 13597127,
+  "sha256": "3fd6d2d3f1102851374881f9420ed7ed6c5bd8661ad7b2581cd7a5e86933af47",
+  "scale": 1
+ },
+ {
+  "symbol": "EURUSD",
+  "month": "2026-01",
+  "repo": "expected-value/dukascopy-ticks",
+  "path": "eur_usd/2026_01.parquet",
+  "size": 15959937,
+  "sha256": "180bb6dfc42867a0dd1c053dd4bf1d7f7214cdf26fc48f149ea217ced0133cc4",
+  "scale": 1
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2020-09",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2020-09.parquet",
+  "size": 33793004,
+  "sha256": "00602077a592ddc1e85aa8d581c232664e5e7e740c95ba1214d7eb8938e0b159",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2020-10",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2020-10.parquet",
+  "size": 27930309,
+  "sha256": "8d6dd823e81e4ef9049ce830217f4e0238e2a6c235a3cf8133f61f3a70098189",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2020-11",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2020-11.parquet",
+  "size": 29029513,
+  "sha256": "4e27587a7769075674a803b8c54665af780ef13d05d00c205556c2536d3ec342",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2020-12",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2020-12.parquet",
+  "size": 25701096,
+  "sha256": "7f5e25e317a5a84afd90563365f56699882f7f3e893dcca62baf7fac6f357e5c",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2021-01",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2021-01.parquet",
+  "size": 33447895,
+  "sha256": "eb4dbadf7ca959d37279d0c32bc45da204b33892f4c3a118f69e05b1e289a682",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2021-02",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2021-02.parquet",
+  "size": 35930364,
+  "sha256": "1120a1d273cec6da0ed8c46c7a8a93e5dab37e32dbf624b32045ce37996bae76",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2021-03",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2021-03.parquet",
+  "size": 44410424,
+  "sha256": "342d722cf6fa9fe9c45f003d09e54a220e45e6e3765e4b62b1b9334ed114f5b2",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2021-04",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2021-04.parquet",
+  "size": 28554992,
+  "sha256": "5e8785e4bdac0d7f78c08368aa921af5bc19a01ea38564090ae5cd6698c34c4c",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2021-05",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2021-05.parquet",
+  "size": 30605527,
+  "sha256": "11f729d5911302701cddea523a2ab6cc0b9f03ae9304cd77404f797ac9190f6d",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2021-06",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2021-06.parquet",
+  "size": 30656409,
+  "sha256": "9bd5fed9f140d27c18965acce1ad73db30bf4f7626ecc8b9113eace61a48f4ce",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2021-07",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2021-07.parquet",
+  "size": 23770441,
+  "sha256": "a47678abe964765c1c100d547b0544a745fb70dfb5524136a12121e6b0612d0b",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2021-08",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2021-08.parquet",
+  "size": 24243236,
+  "sha256": "d1e70bd98f1de01e34d7114debb7438bb2f12ff96d05182574629b6caa04036a",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2021-09",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2021-09.parquet",
+  "size": 30096507,
+  "sha256": "a56fc88bf930ece86107b137c900d8475bd8d621bb184251d589e9dc276be30f",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2021-10",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2021-10.parquet",
+  "size": 28713928,
+  "sha256": "98e873af861f23af18d998d587c6f2c41c79d20178792df4906600d225cc99c2",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2021-11",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2021-11.parquet",
+  "size": 29255766,
+  "sha256": "27d23c24d81464a7011766a1f18522a3f6c8d64004a4d523c5a04d871db52637",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2021-12",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2021-12.parquet",
+  "size": 23934065,
+  "sha256": "a5c49d32000100d3a73ed2d1fcc647c95e407a1da604765342ff1e123d81d2d9",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2022-01",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2022-01.parquet",
+  "size": 42981727,
+  "sha256": "4483d2cb9b92ef61e62364b01748ea0ad42e6db253a0d1c95542496e1a082ca4",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2022-02",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2022-02.parquet",
+  "size": 53528812,
+  "sha256": "3cc66eeac1efbcefd615f935a051149a0f7d7e4a989be107664393d5aa8dba95",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2022-03",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2022-03.parquet",
+  "size": 61927279,
+  "sha256": "b0ecf0dae66647eccb03da9ddcfaa2a0f480bd3bac385ae7cfb9838d7a75d888",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2022-04",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2022-04.parquet",
+  "size": 42505472,
+  "sha256": "9e567eb989d881841130096c9cd02ae24d0002d7ee2b044119e5bda06a9bc354",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2022-05",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2022-05.parquet",
+  "size": 51961600,
+  "sha256": "086938ac8cebd71e47bacdfff99a830ad16a6ea46801e4bb1ffec3734308c771",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2022-06",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2022-06.parquet",
+  "size": 47074759,
+  "sha256": "5ce389ad6fd21ca06b53d85c7f411335cc66efdcc5e6b725446e7c1abdffcbb7",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2022-07",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2022-07.parquet",
+  "size": 50516934,
+  "sha256": "e00a072190bd69e4fa2c657c0fe89c2db81f1d4c2375a56a819695db0f009431",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2022-08",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2022-08.parquet",
+  "size": 39046378,
+  "sha256": "5fa9448e0400c58ef0a00ebe171e72ec8b82b344e667a12aa4ecb0c26e79295b",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2022-09",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2022-09.parquet",
+  "size": 51725409,
+  "sha256": "cc3c718132895b16f9a8e7f6060f772fda6869379120490c510f8653226591b8",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2022-10",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2022-10.parquet",
+  "size": 50565095,
+  "sha256": "80d3b3a3c375cafc628c7cc91a5d14d2b1863130008d7faee8ef44590aaff4c7",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2022-11",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2022-11.parquet",
+  "size": 38152743,
+  "sha256": "4ee2b8ab0490871cc00093265d9781b3dad9baaa4011bb3b27f80dd2870d5980",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2022-12",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2022-12.parquet",
+  "size": 31671500,
+  "sha256": "448fa94bef68220a5eda27cb84d22f40bb13ed1d3a632a017735e1a4ebf90ee5",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2023-01",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2023-01.parquet",
+  "size": 38318900,
+  "sha256": "8a80b847d53546063558154e53151040922de779d311b9a1e0b3ce14f23832d6",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2023-02",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2023-02.parquet",
+  "size": 34507504,
+  "sha256": "d553d0b9ef46b944ac8ee65ecfcc21da9cf6d92f3f19dda0f3c114782267df33",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2023-03",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2023-03.parquet",
+  "size": 48207817,
+  "sha256": "eb7e33cfaa1a203a2078290d1f8b9cd464d2ea693e0a7097ab4bf9ece5fcdcd8",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2023-04",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2023-04.parquet",
+  "size": 32406920,
+  "sha256": "02f825b631fa7af30176e124e11724c8a474c41cc3e2f4d4e725f19c42438c31",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2023-05",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2023-05.parquet",
+  "size": 40943950,
+  "sha256": "e80ec9a93e2dec48e86351a81a3b793b6269917099fdee48673c4d419da5a73a",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2023-06",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2023-06.parquet",
+  "size": 26888278,
+  "sha256": "bfdf0c3ec558d5c205f05ab58c9743b2f5edbf09ba55136e46205c43affd0da5",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2023-07",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2023-07.parquet",
+  "size": 28486235,
+  "sha256": "ec54d53c96c89a36c3c291ce08ea6dcb3604d54d8cd5b68935d77fb7700fdc28",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2023-08",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2023-08.parquet",
+  "size": 22272985,
+  "sha256": "3b35164bffe9288d0d34d612828e2068ab865c8f0e9a1d086e1dee4e2e46127a",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2023-09",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2023-09.parquet",
+  "size": 14242756,
+  "sha256": "752044d1086b6fe61448c78638ea3f0cc7d69043fbd712ce410470a0acdb37e2",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2023-10",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2023-10.parquet",
+  "size": 25291235,
+  "sha256": "0d83753190061c84dd239d41cabcd3c22d735d38b6bb3200f7ffb5ae2221364c",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2023-11",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2023-11.parquet",
+  "size": 26455137,
+  "sha256": "1676101a582f36156bf12b69885c2665457ea18574b5b6401881388abde00dea",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2023-12",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2023-12.parquet",
+  "size": 27977866,
+  "sha256": "0f2ee24ec831a279249fdd288c0e1047f56e840bef8a392f508fcd356f0e8800",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2024-01",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2024-01.parquet",
+  "size": 30260334,
+  "sha256": "357a3571deda36becefa92e8ef0313ed06f81da16b6ca2a8bfff80822aeaf8ff",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2024-02",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2024-02.parquet",
+  "size": 18326475,
+  "sha256": "9c9a91930ab6c75e20734d0290f3605b4d29163551ff3013e27741c486001a94",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2024-03",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2024-03.parquet",
+  "size": 29953908,
+  "sha256": "364d5431586fc8a71b6da3bab5f01c99379058b176a2edd724b321ee390c401a",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2024-04",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2024-04.parquet",
+  "size": 59936209,
+  "sha256": "843d1876ce2a98da66f5e097bc68f54fdecf2cb6d685578058cc77fd9fc7ebba",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2024-05",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2024-05.parquet",
+  "size": 37816990,
+  "sha256": "319fa1625bcc4d92827d438a360989d0f9cc58e2e8994de423bca887d80969a2",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2024-06",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2024-06.parquet",
+  "size": 29419702,
+  "sha256": "e231ee71dc290e098046f8d5a809d178c2cefd2934c2505958d1c97384a96ba8",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2024-07",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2024-07.parquet",
+  "size": 35799100,
+  "sha256": "fc418b69d67465189c0504012a2168a77885ff2a9f46ddd121bb94799b73be53",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2024-08",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2024-08.parquet",
+  "size": 39588833,
+  "sha256": "b6ea8b1169824e15643e55854b3e076e79f049208f2bb89c670d184f59c5ec80",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2024-09",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2024-09.parquet",
+  "size": 33947155,
+  "sha256": "f1cf6503b6ea62b0d62e568cd6496acf761b1c6eefe5e2ebb2280d343573b8c0",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2024-10",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2024-10.parquet",
+  "size": 36808046,
+  "sha256": "5168d6a3cd52ee5e207422c428481c1fd34a7b224e71518861ff1bee4a5c545e",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2024-11",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2024-11.parquet",
+  "size": 39269187,
+  "sha256": "7b87244b7f80e9e9b544af57c61fa714d8cb79ac022371bc1cdbdc593948a815",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2024-12",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2024-12.parquet",
+  "size": 31609698,
+  "sha256": "239b28709b0340308c98d224d64bcd52ffad392801c6772fd7580b7c60e7fc98",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2025-01",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2025-01.parquet",
+  "size": 37045195,
+  "sha256": "412fd8a1ba775222bfea80b340cead08638d68738f9a41d75cbe71783d5a88bf",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2025-02",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2025-02.parquet",
+  "size": 36448869,
+  "sha256": "2f42fc68ca02b6e0e5f0881e23941220d31ea3fcb3d52e98767509b9736fc576",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2025-03",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2025-03.parquet",
+  "size": 33416941,
+  "sha256": "4843d46153ab3e8d508a96531e3ea1c5e920e784d23cfafd8c229821e303b228",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2025-04",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2025-04.parquet",
+  "size": 40817172,
+  "sha256": "384bfc92eb0f6f94d21022309e198059c92345c6e4cb241b6c00fb801c043385",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2025-05",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2025-05.parquet",
+  "size": 34723241,
+  "sha256": "adb160af636a065afd64010df3067017dd7c926ca3c684f67da87bbd4b89332c",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2025-06",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2025-06.parquet",
+  "size": 30872463,
+  "sha256": "b8acb49ddab276dabbb117d3017f8980b3f827e55a1fa52ae7ca565cc809807b",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2025-07",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2025-07.parquet",
+  "size": 27270559,
+  "sha256": "55190b0ba3add563c63b6b63eb2e980eb2dc3c94fa48f574e2d73699f9bac497",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2025-08",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2025-08.parquet",
+  "size": 27820357,
+  "sha256": "853db0ba06a8940ef093aa589bdcfc027743225af8d300131a1b4d8306329bfb",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2025-09",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2025-09.parquet",
+  "size": 38129087,
+  "sha256": "dd3f0f351c1c62d2119d4b15e8035536579f758029a5e1f959bc1ecf812ae0ed",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2025-10",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2025-10.parquet",
+  "size": 47374892,
+  "sha256": "5655c6af2a35cf392bcc9e098e96c061df2f03ff477a3fca0107465df8c6421a",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2025-11",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2025-11.parquet",
+  "size": 42701845,
+  "sha256": "39a2ce813261d75c1d98c79487ee3f031351c7478ff2e84f812be3e057ec4362",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2025-12",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2025-12.parquet",
+  "size": 49114612,
+  "sha256": "55c789933007cd9338972800052c21c561b9ad4e68d194d13ebe541196c27dc9",
+  "scale": 1000
+ },
+ {
+  "symbol": "XAUUSD",
+  "month": "2026-01",
+  "repo": "Henrik404/dukascopy-ticks",
+  "path": "data/XAUUSD/XAUUSD_2026-01.parquet",
+  "size": 62667037,
+  "sha256": "402e6a42cffe8bcb797f7d5971a851f37ff25a76841810f329aef46f3bf003a1",
+  "scale": 1000
+ }
+]
